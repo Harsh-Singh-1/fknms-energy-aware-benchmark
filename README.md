@@ -310,4 +310,4 @@ confidence intervals in `stats_block_ci.csv` exactly.
 
 ## Citation
 
-Pending; manuscript under review at IEEE Access.
+Published in IEEE Access: https://ieeexplore.ieee.org/document/11741130
